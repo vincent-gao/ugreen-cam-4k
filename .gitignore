@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+logs/
+.vs/
+*.user
+.build/
+.swiftpm/
+.DS_Store

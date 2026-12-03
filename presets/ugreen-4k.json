@@ -1,0 +1,13 @@
+{
+  "device": "1D6B:0102",
+  "controls": {
+    "exposure": "auto",
+    "focus": "auto",
+    "white-balance": "auto",
+    "power-line": 1,
+    "sharpness": 30,
+    "brightness": 50,
+    "contrast": 50,
+    "saturation": 40
+  }
+}

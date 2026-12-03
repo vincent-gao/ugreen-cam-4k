@@ -183,6 +183,10 @@ swift build -c release
 
 `exposure` accepts `auto`, `1/60`, `16ms` or a raw value in 100 µs units.
 
+## License
+
+[MIT](LICENSE)
+
 ## Disclaimer
 
 Personal project, not affiliated with UGREEN. "UGREEN" is a trademark of its owner.

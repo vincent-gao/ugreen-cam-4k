@@ -179,6 +179,10 @@ swift build -c release
 
 `exposure` 可以写 `auto`、`1/60`、`16ms` 或原始值（100 µs 为单位）。
 
+## 许可证
+
+[MIT](LICENSE)
+
 ## 声明
 
 这是个人项目，与绿联（UGREEN）公司无关。“UGREEN” 是其所有者的商标。
